@@ -1,0 +1,10 @@
+# 真实配置与抓到的会话（含登录凭据，千万不要提交）
+config.json
+cookie*.txt
+cookies.txt
+course_list.json
+course_list.csv
+course_list_*.csv
+*.log
+*.err
+__pycache__/

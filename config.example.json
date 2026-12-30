@@ -1,0 +1,29 @@
+{
+  "base_url": "https://xsjw.vpn.ccbupt.com.cn",
+  "cookies": "",
+  "cookie_file": "",
+  "user_agent": "",
+  "category": "school",
+  "interval_ms": 2000,
+  "start_time": "",
+  "timeout": 20,
+  "insecure": false,
+  "debug": false,
+  "verify_after_select": true,
+  "one_of": false,
+  "wait": {
+    "interval_sec": 3
+  },
+  "courses": [
+    {
+      "kcId": "x2.xx5062_01"
+    },
+    {
+      "kcm": "课程名关键词"
+    },
+    {
+      "kcId": "x2.xx5062_01",
+      "action": "drop"
+    }
+  ]
+}
